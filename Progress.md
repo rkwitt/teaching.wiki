@@ -1,5 +1,3 @@
-# Progress
-
 ## SS21
 
 ### Machine Learning
